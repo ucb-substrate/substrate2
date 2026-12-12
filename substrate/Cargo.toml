@@ -39,7 +39,7 @@ type_dispatch = { version = "0.5.2", registry = "substrate", path = "../libs/typ
 uniquify = { version = "0.4.1", registry = "substrate", path = "../libs/uniquify" }
 
 [dev-dependencies]
-approx = "0.5"
+approx = "0.7"
 lazy_static = "1"
 
 [build-dependencies]
