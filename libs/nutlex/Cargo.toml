@@ -12,5 +12,5 @@ thiserror = "2"
 enumify = { version = "0.2.2", path = "../enumify", registry = "substrate" }
 
 [dev-dependencies]
-approx = "0.5"
+approx = "0.7"
 

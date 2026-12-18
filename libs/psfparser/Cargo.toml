@@ -17,4 +17,4 @@ float_eq = "1"
 num = { version = "0.4", features = ["serde"] }
 
 [dev-dependencies]
-approx = "0.5"
+approx = "0.7"
