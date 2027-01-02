@@ -14,7 +14,7 @@ toml = { workspace = true }
 cache = { version = "0.7.2", registry = "substrate", path = "../libs/cache" }
 
 [target.'cfg(windows)'.dependencies.windows-sys]
-version = "0.61"
+version = "0.101"
 features = [
   "Win32_Foundation",
   "Win32_UI_Shell",

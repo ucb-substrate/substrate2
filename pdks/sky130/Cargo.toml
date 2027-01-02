@@ -29,7 +29,7 @@ thiserror = "2"
 lazy_static = "1"
 
 [dev-dependencies]
-approx = "0.5"
+approx = "0.7"
 derive-where = "1"
 
 [features]
